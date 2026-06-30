@@ -7,7 +7,6 @@
             </shape>
         </item>
 
-        <!-- Смещение маскирует верхнюю, левую и правую границы, оставляя только нижнюю -->
         <item android:top="-3dp" android:left="-3dp" android:right="-3dp">
             <shape android:shape="rectangle">
                 <stroke android:width="2dp" android:color="@color/brand_cyan" />
