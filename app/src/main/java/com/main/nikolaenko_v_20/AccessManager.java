@@ -66,7 +66,6 @@ public class AccessManager extends AppCompatActivity {
                 String name = etLoginName.getText().toString().trim();
                 String password = etLoginPassword.getText().toString().trim();
 
-                // Базовая валидация или отправка данных на сервер/БД
             }
         });
     }
